@@ -9,5 +9,6 @@ jobs:
         with: {node-version: '22'}
       - name: Tests, demo, chart diff, example
         run: |
+          chmod +x bin/ara1015
           make check
 
