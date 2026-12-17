@@ -1,0 +1,17 @@
+{
+  "name": "ara1015-monitor-de-clima-urbano",
+  "version": "1.0.0",
+  "description": "ARA 1015 Urban Climate Monitor — local trilingual neighborhood heat-island monitor, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
